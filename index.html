@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Coupons and Commas</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,700;1,6..96,400;1,6..96,700&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d0b0c);--ink:light-dark(#0d0b0c,#f6f1f3);--soft:light-dark(#5b5458,#b9aeb3);--pink:#ff2d87;--deep:light-dark(#c4005f,#ff6aa8);--blush:light-dark(#ffe9f2,#2a1520);--line:light-dark(#e6dde1,#33262c);--serif:"Bodoni Moda",Didot,"Times New Roman",serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 Jost,"Futura",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:var(--serif);font-weight:700;line-height:1.05;margin:0 0 .45em}
+a{color:inherit;text-decoration-color:var(--pink);text-decoration-thickness:2px;text-underline-offset:3px}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--pink);outline-offset:2px}
+.band{padding-block:clamp(32px,5vw,72px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;gap:20px;align-items:center;flex-wrap:wrap;padding:10px max(5vw,16px)}
+nav b{font-family:var(--serif);font-size:20px;margin-right:auto}
+nav b i{color:var(--pink)}
+nav a{text-decoration:none;font-weight:500;padding:8px 0}
+nav a:hover{color:var(--deep)}
+</style>
+<nav><div class="wrap"><b>Coupons <i>&amp;</i> Commas</b><a href="#blog">Stories</a><a href="#apprenticeships">Apprenticeships</a><a href="#prep">Prep</a></div></nav>
+
+<style>
+.cover{padding-top:clamp(20px,3vw,40px);border-bottom:1px solid var(--line)}
+.mast{font-family:var(--serif);font-weight:700;font-size:clamp(46px,8vw,112px);line-height:.95;margin:0;text-align:center}
+.mast i{font-weight:400;color:var(--pink)}
+.issue{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;border-block:1px solid var(--ink);padding:8px 0;margin:14px 0 26px;font-weight:500;font-size:15px;color:var(--soft)}
+.cover .grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr) minmax(0,1fr);gap:clamp(16px,3vw,40px);align-items:center}
+.line{margin-bottom:22px}
+.line a{text-decoration:none;display:block}
+.line small{display:block;font-weight:600;font-size:14px;margin-bottom:2px;color:var(--deep)}
+.line span{font-family:var(--serif);font-size:clamp(21px,2.3vw,28px);line-height:1.1;display:block}
+.line em{font-style:italic}
+.line a:hover span{text-decoration:underline;text-decoration-color:var(--pink)}
+.cover svg{width:100%;height:auto;display:block}
+.cover .by{text-align:center;font-size:16px;color:var(--soft);margin:22px auto 0;max-width:40em}
+@media(max-width:820px){.cover .grid{grid-template-columns:minmax(0,1fr)}.cover svg{max-width:400px;margin:0 auto;order:-1}}
+</style>
+<header class="cover band"><div class="wrap">
+  <h1 class="mast">Coupons <i>&amp;</i> Commas</h1>
+  <div class="issue"><span>The money issue</span><span>Finance, explained like a story</span><span>Winter 2026</span></div>
+  <div class="grid">
+    <div>
+      <div class="line"><a href="#what-is-a-bond"><small>The basics</small><span>What is a bond? <em>An IOU in its Sunday best</em></span></a></div>
+      <div class="line"><a href="#two-water-companies"><small>Real deal</small><span>A tale of two water companies</span></a></div>
+      <div class="line"><a href="#women-in-the-room"><small>Power</small><span>Who's in the room? <em>Women and the world of money</em></span></a></div>
+    </div>
+    <svg viewBox="0 0 440 520" role="img" aria-label="A bond certificate with a row of tear off coupons, one being snipped off with scissors">
+      <ellipse cx="220" cy="498" rx="180" ry="14" fill="#ffd1e4"/>
+      <g transform="rotate(-5 220 250)">
+        <rect x="50" y="40" width="340" height="300" rx="6" fill="#fff" stroke="#0d0b0c" stroke-width="1.5"/>
+        <rect x="64" y="54" width="312" height="272" fill="none" stroke="#0d0b0c" stroke-width=".8"/>
+        <text x="220" y="112" text-anchor="middle" font-family="Bodoni Moda,Didot,serif" font-weight="700" font-size="44" fill="#0d0b0c">Bond</text>
+        <text x="220" y="140" text-anchor="middle" font-family="Bodoni Moda,Didot,serif" font-style="italic" font-size="15" fill="#0d0b0c">I promise to repay £100 in 2032</text>
+        <text x="220" y="162" text-anchor="middle" font-family="Bodoni Moda,Didot,serif" font-style="italic" font-size="15" fill="#0d0b0c">and pay you interest every year</text>
+        <circle cx="130" cy="250" r="34" fill="#ff2d87"/><circle cx="130" cy="250" r="26" fill="none" stroke="#fff" stroke-width="1.5"/>
+        <text x="130" y="256" text-anchor="middle" font-family="Bodoni Moda,serif" font-weight="700" font-size="16" fill="#fff">Seal</text>
+        <line x1="230" y1="272" x2="350" y2="272" stroke="#0d0b0c"/>
+        <text x="290" y="292" text-anchor="middle" font-family="Jost,sans-serif" font-size="12" fill="#5b5458">signed, the borrower</text>
+        <g font-family="Bodoni Moda,serif" font-weight="700" font-size="14" fill="#0d0b0c">
+          <rect x="50" y="352" width="102" height="64" rx="4" fill="#fff" stroke="#0d0b0c" stroke-dasharray="4 3"/><text x="101" y="380" text-anchor="middle">Coupon</text><text x="101" y="400" text-anchor="middle" font-weight="400" font-style="italic">Year 1</text>
+          <rect x="162" y="352" width="102" height="64" rx="4" fill="#fff" stroke="#0d0b0c" stroke-dasharray="4 3"/><text x="213" y="380" text-anchor="middle">Coupon</text><text x="213" y="400" text-anchor="middle" font-weight="400" font-style="italic">Year 2</text>
+        </g>
+      </g>
+      <g transform="translate(286 382) rotate(12)">
+        <rect width="102" height="64" rx="4" fill="#ff2d87"/>
+        <text x="51" y="28" text-anchor="middle" font-family="Bodoni Moda,serif" font-weight="700" font-size="14" fill="#fff">Coupon</text>
+        <text x="51" y="48" text-anchor="middle" font-family="Bodoni Moda,serif" font-style="italic" font-size="14" fill="#fff">Year 3</text>
+      </g>
+      <g transform="translate(330 330) rotate(35)">
+        <path d="M0 0 L78 -11 L80 -4 Z" fill="#e9e3e6" stroke="#0d0b0c" stroke-width=".6"/><path d="M0 0 L78 11 L80 4 Z" fill="#d3cbcf" stroke="#0d0b0c" stroke-width=".6"/>
+        <circle cx="-15" cy="-13" r="13" fill="none" stroke="#0d0b0c" stroke-width="6"/><circle cx="-15" cy="13" r="13" fill="none" stroke="#0d0b0c" stroke-width="6"/>
+      </g>
+    </svg>
+    <div>
+      <div class="line"><a href="#three-girls"><small>Opinion</small><span>Why are there only three girls <em>in my Computer Science class?</em></span></a></div>
+      <div class="line"><a href="#apprenticeships"><small>Your next move</small><span>Find the apprenticeships <em>your grades can open</em></span></a></div>
+    </div>
+  </div>
+  <p class="by">By Gabby Malik, A Level student (Maths, Computer Science, English Literature). Written to help more students, especially girls, see themselves in finance.</p>
+</div></header>
+
+<style>
+#blog .intro{max-width:40em;font-size:19px;color:var(--soft);margin:0 auto;text-align:center}
+article{max-width:44em;margin:56px auto 0;padding-top:36px;border-top:1.5px solid var(--ink)}
+.kick{font-weight:600;color:var(--deep);font-size:15px}
+article h2{font-size:clamp(34px,5vw,54px);margin-top:4px}
+article h2 i{font-weight:400}
+.dek{font-size:20px;line-height:1.4;color:var(--soft);margin:0 0 10px}
+.meta{color:var(--soft);font-size:14px;margin-bottom:1.6em}
+article h3{font-size:26px;margin-top:1.7em}
+article>p.lead::first-letter{font-family:var(--serif);font-weight:700;float:left;font-size:4.2em;line-height:.85;padding:6px 10px 0 0;color:var(--pink)}
+.pull{font-family:var(--serif);font-style:italic;font-size:clamp(26px,3.4vw,36px);line-height:1.15;text-align:center;margin:1.4em 0;padding:18px 0;border-block:1px solid var(--line)}
+dl.cast{display:grid;grid-template-columns:minmax(6.5em,max-content) minmax(0,1fr);gap:10px 20px;margin:1em 0}
+dl.cast dt{font-family:var(--serif);font-weight:700;font-size:19px}dl.cast dd{margin:0}
+.take{background:var(--blush);padding:18px 22px;margin:1.8em 0;border-left:4px solid var(--pink)}
+.take b{display:block;font-family:var(--serif);font-size:22px;margin-bottom:6px}
+.take p{margin:0 0 .7em}.take p:last-child{margin:0}
+.src{font-size:14px;color:var(--soft)}
+.minute{border:1.5px solid var(--ink);padding:16px 20px;margin:1.4em 0}
+.minute b{font-family:var(--serif);font-size:20px;display:block;margin-bottom:4px}
+.minute ol{margin:0;padding-left:20px}.minute li{margin-bottom:6px}
+.duel,.stat{display:grid;gap:2px;margin:1.6em 0;background:var(--ink)}
+.duel{grid-template-columns:repeat(2,minmax(0,1fr))}.stat{grid-template-columns:repeat(3,minmax(0,1fr))}
+.duel>div,.stat>div{background:var(--bg);padding:18px}
+.duel h4{margin:0 0 6px;font-weight:600;font-size:15px}
+.big{font-family:var(--serif);font-size:44px;font-weight:700;line-height:1;color:var(--deep)}
+.stat p,.duel p{margin:6px 0 0;font-size:15px}
+.bars{margin:1.4em 0}
+.bars .row{display:grid;grid-template-columns:9em minmax(0,1fr);gap:12px;align-items:center;margin:9px 0;font-size:15px}
+.bars .bar{height:30px;background:var(--line);position:relative}
+.bars .bar i{position:absolute;inset:0 auto 0 0;background:var(--pink)}
+.bars .bar span{position:absolute;left:10px;top:3px;font-weight:600;color:#0d0b0c}
+@media(max-width:560px){.duel,.stat{grid-template-columns:minmax(0,1fr)}.bars .row{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="blog" class="band"><div class="wrap">
+  <h2 style="font-size:clamp(40px,6vw,72px);text-align:center">The stories</h2>
+  <p class="intro">Every story takes one idea from the world of money and dresses it in something you already understand: a lunch IOU, a sold out gig, a school report.</p>
+
+  <article id="what-is-a-bond">
+    <div class="kick">The basics</div>
+    <h2>What is a bond? <i>An IOU in its Sunday best</i></h2>
+    <p class="dek">The most important thing in finance you were never taught at school, explained with lunch money.</p>
+    <p class="meta">5 minute read</p>
+    <p class="lead">Imagine your best friend forgets her purse and borrows £10 for lunch. She promises to give you £11 back next Friday, as a thank you for waiting. Without realising it, the two of you have just invented a bond.</p>
+    <p>A bond is exactly that promise, dressed up for a much bigger occasion. Instead of one friend borrowing £10, a company or a government borrows hundreds of millions of pounds. Instead of one lender, there are thousands of investors, such as pension funds and insurers, each lending a slice.</p>
+    <h3>The cast</h3>
+    <dl class="cast">
+      <dt>Issuer</dt><dd>The borrower: your friend at lunch, or a water company that needs to build new pipes.</dd>
+      <dt>Investor</dt><dd>The lender: you, holding out the £10.</dd>
+      <dt>Principal</dt><dd>The amount borrowed, which must be paid back at the end. The main course.</dd>
+      <dt>Coupon</dt><dd>The regular interest payment. Old paper bonds really did have little tickets printed along the bottom, which owners snipped off with scissors and handed in to collect their interest.</dd>
+      <dt>Maturity</dt><dd>The date the story ends and the principal comes home.</dd>
+    </dl>
+    <h3>Price and yield: a seesaw</h3>
+    <p>Bonds can be bought and sold after they are issued, and here is the part that confuses everyone. When a bond's price goes down, its yield (the return you actually earn) goes up. They sit on opposite ends of a seesaw.</p>
+    <p>Think of last season's handbag. The day the new collection drops, nobody will pay full price for the old one. Its price falls until it becomes a fair deal again. Bonds work the same way: if new bonds start paying 6%, nobody wants your old 4% bond at full price, so its price sinks until the buyer's return matches what she could get elsewhere.</p>
+    <p class="pull">Yield is the price of doubt.</p>
+    <p>The less sure lenders are that they will be paid back, the more they ask to be paid for waiting.</p>
+    <h3>Credit ratings: a school report for borrowers</h3>
+    <p>Agencies such as Moody's, S&amp;P and Fitch give borrowers grades, a bit like a school report. A borrower with straight As borrows cheaply. A borrower with a patchy record has to promise more, just as the friend who "forgot" to pay you back last time would have to offer £12 instead of £11 before you lent again.</p>
+    <h3>Where the bankers come in</h3>
+    <p>This is the job of a Debt Capital Markets (DCM) team. If a bond is a wedding between a borrower and its lenders, DCM bankers are the wedding planners. They help the borrower decide how much to raise, for how long and at what price, then go out and find the guests. All the investors' orders together are called the order book. When far more people want a seat than there are seats, the deal is "oversubscribed", and the borrower can often trim the interest it pays.</p>
+    <div class="take"><b>My take</b>
+      <p>When I hear the word bond, I think of its everyday meaning: a connection you share with someone. Lending your friend lunch money creates exactly that. You share something, she owes it back, and until she does, the two of you are tied together.</p>
+      <p>So a bond is a transaction, but it is also a moral promise. And because time is money, the longer someone holds on to what they owe, the more they should pay you for waiting.</p>
+    </div>
+  </article>
+
+  <article id="two-water-companies">
+    <div class="kick">Real deal · December 2026</div>
+    <h2>A tale of two water companies</h2>
+    <p class="dek">Same industry, same week. One had lenders queueing round the block. The other offered a huge reward and still could not find enough.</p>
+    <p class="meta">6 minute read</p>
+    <p class="lead">Charles Dickens opened <i>A Tale of Two Cities</i> with "It was the best of times, it was the worst of times." In the second week of December 2026, two English water companies lived out that line, within days of each other.</p>
+    <div class="minute"><b>The story in one minute</b>
+      <ol>
+        <li>Two water companies both needed to borrow money by selling bonds.</li>
+        <li>Southern Water asked for £400 million. Lenders offered it more than £1.6 billion.</li>
+        <li>South East Water asked for £250 million and offered a much bigger reward. Not enough lenders said yes, so it gave up.</li>
+        <li>The difference was not the reward. It was trust.</li>
+      </ol>
+    </div>
+    <div class="duel">
+      <div><h4>Southern Water</h4><div class="big">£7.13</div><p>paid each year for every £100 lent, and lenders queued four times over</p></div>
+      <div><h4>South East Water</h4><div class="big">about £11</div><p>offered each year for every £100 lent, and still not enough takers</p></div>
+    </div>
+    <h3>The best of times</h3>
+    <p>On 9 December, Southern Water sold £400 million of bonds. Put simply: for every £100 a lender hands over, Southern Water pays them £7.13 every year until 2032, then gives the £100 back. Lenders actually paid £99.60 for each £100 bond, like buying a £100 gift card for slightly less than it is worth, so their real return works out at about 7.2% a year.</p>
+    <p>So many lenders wanted in that the orders added up to more than £1.6 billion. That is four times what Southern Water needed, like a gig where four people queue for every ticket.</p>
+    <h3>The worst of times</h3>
+    <p>A few days later, South East Water tried to borrow £250 million for five years. To tempt lenders, it offered around 11% a year, roughly £11 for every £100, nearly £4 more than Southern Water. That is a very high price for a water company. Even so, not enough lenders would commit, and the deal was cancelled in mid December. It was the second time this year: a smaller attempt in September had also been abandoned.</p>
+    <h3>Why such different endings?</h3>
+    <p>If you were lending money, a bigger reward should sound better. So why did lenders turn down South East Water's £11?</p>
+    <p>Because a huge reward can be a warning sign. Remember the seesaw: yield is the price of doubt. When a borrower has to offer that much, it suggests even the borrower knows people are worried. And a big promise is worth nothing if it is not kept.</p>
+    <p>Think of a group project. You trust the teammate who has already put in hours of their own work far more than the one who just promises they will do loads later. Southern Water's owners had put in a lot of their own money. According to Moody's, funds managed by Macquarie have invested more than £1.8 billion into Southern Water since 2021. That money is at risk first if things go wrong, which tells lenders the owners truly believe in the company. South East Water's owners had added £50 million in October, which was not enough to win lenders over.</p>
+    <p class="pull">You cannot buy trust with a higher interest rate.</p>
+    <h3>What this teaches about DCM</h3>
+    <p>A DCM team does more than set a number. It reads the room: when to launch, how much to ask for, and whether investors believe the story. Southern Water's bankers launched into strong demand. South East Water shows the other side of the job, where sometimes the right call is to step back and try again in the new year.</p>
+    <div class="take"><b>My take</b>
+      <p>For me, the lesson is that trust matters more than anything. South East Water offered a huge reward and still could not convince people, which shows that money alone cannot replace trust.</p>
+      <p>It is also a warning about getting in over your head. The more people doubt you can pay back what you owe, the harder and more expensive it becomes to borrow at all.</p>
+    </div>
+    <p class="src">Sources: <a href="https://cbonds.com/news/4224503/">Cbonds, Southern Water new issue (10 Dec 2026)</a> · <a href="https://www.globalcapital.com/article/2h9nv62mamps7l2scqvwg/corporate-bonds/high-grade-and-crossover-bonds/southern-water-makes-splash-with-400m-bond">GlobalCapital (10 Dec 2026)</a> · <a href="https://www.watermagazine.co.uk/2026/12/15/south-east-water-postpones-250m-bond-issue-after-investor-talks/">Water Magazine (15 Dec 2026)</a> · <a href="https://ratings.moodys.com/ratings-news/471217">Moody's rating action</a></p>
+  </article>
+
+  <article id="women-in-the-room">
+    <div class="kick">Power</div>
+    <h2>Who's in the room? <i>Women and the world of money</i></h2>
+    <p class="dek">Women are climbing finance's ladder faster than ever. So why does the top floor still look so empty?</p>
+    <p class="meta">6 minute read</p>
+    <p class="lead">Picture a dinner party where the top table seats ten. In UK financial services today, roughly four of those chairs go to women, and six to men. Ten years ago, it was closer to three. Progress, yes. A finished table, no.</p>
+    <div class="stat">
+      <div><div class="big">37%</div><p>of senior roles in UK financial services are held by women, up from 29% a decade ago</p></div>
+      <div><div class="big">39,200</div><p>women in senior management, up from 14,800 when the Women in Finance Charter began</p></div>
+      <div><div class="big">400+</div><p>firms have signed the HM Treasury Women in Finance Charter since March 2016</p></div>
+    </div>
+    <h3>A building where the lift stops early</h3>
+    <p>Imagine a bank as a four storey building. Everyone is placed on a floor according to how much they earn, from the ground floor up to the penthouse. Plenty of women work in the building. The question is which floors they reach.</p>
+    <div class="bars" aria-label="Share of women in the top paid quarter at Goldman Sachs UK in 2025">
+      <div class="row"><span>Top floor at Goldman Sachs UK, 2025</span><div class="bar"><i style="width:26%"></i><span>26% women</span></div></div>
+      <div class="row"><span>An equal floor</span><div class="bar"><i style="width:50%"></i><span>50%</span></div></div>
+    </div>
+    <p>At Goldman Sachs' UK business, just 26% of the best paid quarter of staff in 2025 were women. The lift is running, but for women it still tends to stop a few floors short of the penthouse. That gap at the top is the main reason banks report such large gender pay gaps: it is less about two people being paid differently for the same job, and more about who reaches the jobs that pay the most.</p>
+    <h3>From glass ceiling to glass cliff</h3>
+    <p>You have probably heard of the glass ceiling: an invisible barrier that stops women rising. Researchers have also described a "glass cliff", where women are more likely to be handed the top job in a crisis, exactly when the risk of falling is greatest.</p>
+    <p>Jane Fraser took charge of Citigroup in 2021, the first woman ever to run a major Wall Street bank, at a moment when the bank was struggling. Five years on, Citi reported its highest quarterly revenue in a decade in April 2026, and its share price had risen about 83% since she became chief executive. She is now chair of the board too, and is still the only woman to have run a Wall Street bank. She did not just survive the cliff; she turned it into a stage.</p>
+    <p class="pull">The point is not one woman at the top. It is a full table.</p>
+    <h3>What this means for us</h3>
+    <p>Degree apprenticeships matter here. They open the door at 18 and pay you while you learn. Programmes such as HSBC's Girls in Finance and PwC's Females of the Future let you see the room before you are in it. I have been to both.</p>
+    <div class="take"><b>My take</b>
+      <p>For me, it comes down to role models. Seeing a woman who has already made it in this world makes it far less scary to step into it yourself.</p>
+      <p>At my Deloitte work experience, many of the senior people we met were women, glammed up and in heels. There is still an old idea that if you care about how you look, you cannot be clever: the "dumb blonde" stereotype. Those women proved you can be both. So can we.</p>
+    </div>
+    <p class="src">Sources: <a href="https://www.icaew.com/cpd-courses-and-career/academy/leadership-development-programmes/women-in-leadership/celebrating-ten-years-of-women-in-finance-charter">ICAEW on the 10 Year Review (July 2026)</a> · <a href="https://www.gov.uk/government/publications/the-10-year-review-of-the-women-in-finance-charter/the-10-year-review-of-the-women-in-finance-charter">HM Treasury, 10 Year Review (June 2026)</a> · <a href="https://www.thestar.com.my/business/business-news/2026/12/09/uk-banks-bonus-season-shows-gender-pay-gap">Bloomberg via The Star (9 Dec 2026)</a> · <a href="https://fortune.com/ranking/most-powerful-women/2026/jane-fraser/">Fortune Most Powerful Women 2026</a></p>
+  </article>
+
+  <article id="three-girls">
+    <div class="kick">Opinion</div>
+    <h2>Why are there only three girls <i>in my Computer Science class?</i></h2>
+    <p class="dek">My English class is an even mix. My Computer Science class is not. The numbers say my school is not unusual, and the reasons are not what you might think.</p>
+    <p class="meta">6 minute read</p>
+    <p class="lead">In my A Level Computer Science class there are three girls, including me. In Maths there are four. Walk down the corridor to English Literature and the room is roughly half and half. For a long time I assumed that was just my school. It is not.</p>
+    <div class="bars" aria-label="Share of A level entries by girls in 2026">
+      <div class="row"><span>Computing A level</span><div class="bar"><i style="width:18.9%"></i><span>18.9% girls</span></div></div>
+      <div class="row"><span>Physics A level</span><div class="bar"><i style="width:23.7%"></i><span>23.7%</span></div></div>
+      <div class="row"><span>Further Maths A level</span><div class="bar"><i style="width:26.4%"></i><span>26.4%</span></div></div>
+      <div class="row"><span>Maths A level</span><div class="bar"><i style="width:37.1%"></i><span>37.1%</span></div></div>
+      <div class="row"><span>Half</span><div class="bar"><i style="width:50%"></i><span>50%</span></div></div>
+    </div>
+    <p class="src" style="margin-top:-8px">Share of UK A level entries by girls, summer 2026.</p>
+    <h3>It is not about ability</h3>
+    <p>The easy explanation would be that girls are simply worse at these subjects. The evidence says otherwise. Research from the Institute for Fiscal Studies found that girls and boys do about equally well in GCSE maths and physics. Yet even among students who got top grades, far fewer girls carry on: of those with an A or A* in GCSE physics, 13% of girls took the A level, compared with 39% of boys.</p>
+    <p>In other words, the talent is there. Something happens at the crossroads between GCSE and A level.</p>
+    <h3>So what happens at the crossroads?</h3>
+    <p>Think of choosing A levels like choosing a seat in a canteen. Most of us, without thinking, head for the table where people like us are already sitting. If you look into a Computer Science classroom and see a room full of boys, it feels like someone else's table, even if you have every right to sit there.</p>
+    <p>There is evidence that the room itself matters. The Girls' Schools Association found that girls at girls' schools are 2.9 times more likely to take Further Maths, and 2.2 times more likely to take Physics, than girls at mixed schools. When there is no "boys' table" to avoid, more girls simply sit down.</p>
+    <h3>A woman called Steve</h3>
+    <p>If anyone understood the boys' table, it was Dame Stephanie Shirley. She arrived in Britain as a child refugee on the Kindertransport and grew up to work in early computing. In 1962, with just £6, she started a software company from her dining table, called Freelance Programmers, with the aim of giving work to women.</p>
+    <p>At first, nobody answered her business letters. Her husband suggested signing them with her family nickname, Steve. She sent exactly the same letters as "Steve Shirley", and the replies started coming in.</p>
+    <p>Of her first 300 or so programmers, all but three were women, many working from home around their children. Her company went on to work on the black box recorder for Concorde and grew to around 8,500 staff, valued at nearly $3 billion. She died in 2025, aged 91. She had to pretend to be a man to get through the door, and then she built a room where women did not have to.</p>
+    <p class="pull">Talent was never the missing piece. Belonging was.</p>
+    <h3>What would actually help</h3>
+    <ul>
+      <li><b>See it to be it.</b> Bring women who work in tech and finance into schools before students choose their A levels, not after.</li>
+      <li><b>Fill the room, not one seat.</b> Encourage girls to choose these subjects together with friends, so nobody is the only one.</li>
+      <li><b>Change the picture.</b> Computer Science is not just gaming and hoodies. It is fashion tech, health apps, banking and design.</li>
+      <li><b>Open more doors at 18.</b> Degree apprenticeships let girls earn while they learn, in teams where they can see where they could end up.</li>
+    </ul>
+    <div class="take"><b>My take</b>
+      <p>Maths opened so many doors for me. I always knew I wanted to go into finance or tech, and I was strong at it at GCSE. I went to a girls' school, surrounded by so many clever girls, and it did wonders for my confidence. Everyone was doing everything, so I was never scared to pick these A levels.</p>
+      <p>Then I moved to a mixed sixth form because I wanted a change. Suddenly there were far fewer girls in STEM, but it did not bother me, because I knew I could hold my own and even outshine the people around me.</p>
+      <p>To a Year 11 girl who is unsure, I would say: just go for it. Never let fear stop you from chasing your dreams, because in the end the only person you will blame is yourself.</p>
+    </div>
+    <p class="src">Sources: <a href="https://wise.theiet.org/resources-and-impact/research-and-statistics/a-level-results-2026/">WISE, A level results 2026</a> · <a href="https://mei.org.uk/?p=28653">MEI, 2026 entries by gender</a> · <a href="https://ifs.org.uk/publications/13276">Institute for Fiscal Studies</a> · <a href="https://gsa.uk.com/wp-content/uploads/2026/05/The-Academic-Attainment-and-Representation-of-Girls-in-STEM.pdf">Girls' Schools Association (2026)</a> · <a href="https://www.npr.org/sections/alltechconsidered/2014/06/12/321098728/how-dame-shirley-jumped-over-tech-gender-gap-in-the-1960s">NPR</a> · <a href="https://computerhistory.org/blog/in-memoriam-dame-stephanie-shirley-1933-2025/">Computer History Museum</a> · <a href="https://blog.sciencemuseum.org.uk/remembering-dame-stephanie-steve-shirley/">Science Museum</a></p>
+  </article>
+</div></section>
+
+<style>
+#apprenticeships{background:var(--blush);border-block:1px solid var(--line)}
+#apprenticeships h2{font-size:clamp(40px,6vw,72px)}
+#apprenticeships h2 i{font-weight:400}
+#apprenticeships .intro{max-width:46em;font-size:19px;color:var(--soft)}
+.checker{background:var(--bg);border:1.5px solid var(--ink);padding:18px 20px;margin:24px 0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;align-items:end}
+.checker h3{grid-column:1/-1;font-size:24px;margin:0}
+.checker label{font-size:14px;font-weight:600;display:grid;gap:6px}
+.checker select{min-height:44px;font:16px Jost,sans-serif;padding:0 10px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
+.checker .tick{display:flex;gap:8px;align-items:center;min-height:44px}
+.checker .tick input{width:22px;height:22px;accent-color:#ff2d87}
+.checker output{grid-column:1/-1;font-family:var(--serif);font-size:20px}
+.filters{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:18px}
+.filters button{min-height:44px;padding:0 18px;border-radius:999px;border:1.5px solid var(--ink);background:var(--bg);color:var(--ink);font:500 15px Jost,sans-serif;cursor:pointer}
+.filters button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:16px}
+.card{background:var(--bg);border:1px solid var(--line);padding:18px 18px 16px;display:flex;flex-direction:column;gap:8px}
+.card .firm{font-family:var(--serif);font-size:26px;font-weight:700;line-height:1.05}
+.card .prog{font-weight:500}
+.card .deg{font-size:15px;color:var(--soft)}
+.chips{display:flex;gap:6px;flex-wrap:wrap;margin-top:auto;padding-top:6px}
+.chip{font-size:14px;font-weight:600;padding:4px 10px;border:1px solid var(--line)}
+.chip.ok{background:#ff2d87;border-color:#ff2d87;color:#0d0b0c}
+.chip.no{border-color:var(--ink)}
+.chip.when{border-color:var(--deep);color:var(--deep)}
+.card a{font-weight:600;font-size:15px}
+.note{font-size:14px;color:var(--soft);margin-top:16px}
+@media(max-width:700px){.checker{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section id="apprenticeships" class="band"><div class="wrap">
+  <h2>Find the apprenticeships <i>your grades can open</i></h2>
+  <p class="intro">Earn a salary and a degree at the same time, with no tuition fees. Over 20 programmes across finance, technology and engineering. Enter your predicted grades and every programme will tell you whether you meet its minimum.</p>
+  <div class="checker">
+    <h3>Your predicted grades</h3>
+    <label for="g1">Subject 1<select id="g1"><option value="">Choose</option></select></label>
+    <label for="g2">Subject 2<select id="g2"><option value="">Choose</option></select></label>
+    <label for="g3">Subject 3<select id="g3"><option value="">Choose</option></select></label>
+    <div><label class="tick" for="ma"><input type="checkbox" id="ma">Subject 1 is Maths</label><label class="tick" for="cs"><input type="checkbox" id="cs">I take Computer Science</label></div>
+    <output id="sum" aria-live="polite">Choose your grades to see which programmes you qualify for.</output>
+  </div>
+  <div class="filters">
+    <button id="f-all" aria-pressed="true" data-f="all">All</button>
+    <button id="f-bank" aria-pressed="false" data-f="Finance">Finance and banking</button>
+    <button id="f-tech" aria-pressed="false" data-f="Tech">Technology</button>
+    <button id="f-eng" aria-pressed="false" data-f="Engineering">Engineering</button>
+  </div>
+  <div class="cards" id="list"></div>
+  <p class="note">Checked 19 December 2026. Grade checks use UCAS points and only the minimums each firm lists; they are a guide, not a promise. Always confirm on the firm's own page, and note that some firms allow only one application per season.</p>
+</div></section>
+
+<style>
+#prep h2{font-size:clamp(40px,6vw,72px);text-align:center}
+.cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,40px);margin-top:24px}
+.cols>div{border-top:1.5px solid var(--ink);padding-top:14px}
+.cols h3{font-size:26px}
+.cols ul{padding-left:18px;margin:0}.cols li{margin-bottom:10px}
+.q{background:var(--pink);color:#0d0b0c;padding:14px 16px;margin:10px 0;font-family:var(--serif);font-size:19px;line-height:1.3}
+.q span{display:block;font-family:Jost,sans-serif;font-size:14px;margin-top:6px;font-weight:500}
+@media(max-width:860px){.cols{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="prep" class="band"><div class="wrap">
+  <h2>Preparing your application</h2>
+  <div class="cols">
+    <div>
+      <h3>Real written questions</h3>
+      <p>These are the two questions on the Bank of America Debt Capital Markets 2027 application form:</p>
+      <div class="q">Describe the function of the division you have selected and why you have applied to Bank of America.<span>200 words</span></div>
+      <div class="q">Tell us about a goal you set for yourself and how you reached it. How does this achievement differentiate you from others?<span>150 words</span></div>
+      <p class="src">Seen on the application portal, December 2026.</p>
+    </div>
+    <div>
+      <h3>Tips that actually matter</h3>
+      <ul>
+        <li><b>Apply early.</b> Banks assess applications as they arrive, and some close roles before the deadline.</li>
+        <li><b>Check the limits.</b> Bank of America allows only one EMEA application per season, and Deutsche Bank one per UK season. Choose carefully.</li>
+        <li><b>Know the team.</b> Be able to explain what the division does in one plain sentence. If you can explain it to a 12 year old, you understand it.</li>
+        <li><b>Follow one real deal.</b> Talking about a specific bond or company beats generic enthusiasm every time.</li>
+      </ul>
+    </div>
+    <div>
+      <h3>Free ways to build skills</h3>
+      <ul>
+        <li><a href="https://www.theforage.com">Forage</a>: free virtual work experience made by real banks.</li>
+        <li><a href="https://www.the-trackr.com">Trackr</a>: tracks opening and closing dates across finance.</li>
+        <li><a href="https://www.amplifyme.com">Amplify</a>: trading and finance simulations.</li>
+        <li><a href="https://www.investopedia.com/simulator/">Investopedia simulator</a>: practise investing with pretend money.</li>
+      </ul>
+    </div>
+  </div>
+</div></section>
+
+<style>
+footer{background:var(--pink);color:#0d0b0c;font-size:15px}
+footer .wrap{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between;align-items:end}
+footer b{font-family:var(--serif);font-size:30px;display:block;line-height:1}
+footer b i{font-weight:400}
+</style>
+<footer class="band"><div class="wrap">
+  <div><b>Coupons <i>&amp;</i> Commas</b>Finance explained in plain English, by Gabby Malik.</div>
+  <div>Written and curated by Gabby Malik, built with the help of AI tools.<br>Last updated 19 December 2026 · For learning only, not financial advice.</div>
+</div></footer>
+
+<script>
+{
+const rows=[
+ {firm:"Bank of America",prog:"Debt Capital Markets Apprentice 2027",area:"Finance",degree:"Degree in Applied Finance, Level 6, 4 years, London",min:128,label:"ABB",date:"2027-02-14",url:"https://careers.bankofamerica.com/en-us/students/job-detail/15328/global-capital-markets-debt-capital-markets-2027-apprentice-within-the-global-corporate-investment-banking-division-x2013-london-london-united-kingdom"},
+ {firm:"Bank of America",prog:"Global Markets Apprenticeship 2027",area:"Finance",degree:"Degree in Applied Finance, Level 6, 4 years, London",min:120,label:"BBB",date:"2027-01-31",url:"https://careers.bankofamerica.com/en-us/students/job-detail/15333/emea-global-markets-apprenticeship-2027-london-london-united-kingdom"},
+ {firm:"Deutsche Bank",prog:"Investment Bank: Capital Markets Apprenticeship 2027",area:"Finance",degree:"BSc Applied Finance, Queen Mary University of London",min:144,label:"AAA with an A in Maths",mathsA:true,when:"Rolling, apply early",url:"https://www.gradcracker.com/hub/403/deutsche-bank/degree-apprenticeship/88489/deutsche-bank-apprenticeship-programme-investment-bank-capital-markets-2027"},
+ {firm:"Deutsche Bank",prog:"Fixed Income and Currencies Apprenticeship 2027",area:"Finance",degree:"Applied Finance degree, with CISI and CFA support",when:"See listing",url:"https://www.gradcracker.com/hub/403/deutsche-bank/degree-apprenticeship/88481/deutsche-bank-apprenticeship-programme-investment-bank-fixed-income-and-currencies-2027"},
+ {firm:"Deutsche Bank",prog:"Corporate Bank Apprenticeship 2027",area:"Finance",degree:"BSc Applied Banking, University of Exeter",when:"See listing",url:"https://www.gradcracker.com/hub/403/deutsche-bank/degree-apprenticeship/88487/deutsche-bank-apprenticeship-programme-corporate-bank-2027"},
+ {firm:"Goldman Sachs",prog:"FICC and Equities Degree Apprenticeship 2027",area:"Finance",degree:"BSc Applied Finance, Queen Mary University of London, 4 years",when:"Open now",url:"https://www.goldmansachs.com/careers/students/programs-and-internships/emea/degree-apprentices"},
+ {firm:"UBS",prog:"Degree apprenticeships in Wealth Management, Investment Bank and Treasury",area:"Finance",degree:"BSc Applied Finance, University of Exeter, 4 years",min:128,label:"ABB",when:"See UBS page",url:"https://www.ubs.com/uk-apprenticeships"},
+ {firm:"Barclays",prog:"UK Corporate Banking Degree Apprenticeship 2027",area:"Finance",degree:"Degree apprenticeship, Canary Wharf, London",when:"May close early",url:"https://search.jobs.barclays/job/london/uk-corporate-banking-degree-apprenticeship-programme-2027-london/13015/100812856416"},
+ {firm:"Barclays",prog:"Business Banking Degree Apprenticeship 2027",area:"Finance",degree:"Financial Services Professional degree apprenticeship, London",pay:"£25,200",when:"May close early",url:"https://search.jobs.barclays/job/london/2027-business-banking-degree-apprenticeship-programme-london/13015/100411086720"},
+ {firm:"JPMorganChase",prog:"Financial Services Apprenticeship",area:"Finance",degree:"BSc Applied Finance and Banking, University of Exeter (2026 intake)",when:"2027 not yet confirmed",url:"https://www.jpmorganchase.com/careers"},
+ {firm:"PwC",prog:"Accounting Flying Start Degree",area:"Finance",degree:"Degree with paid placements at PwC. London, Manchester, Newcastle, Reading or Belfast. Apply through UCAS",min:144,label:"AAA typical at Queen Mary",when:"Through UCAS",url:"https://www.pwc.co.uk/careers/student-careers/school-careers/our-programmes/flying-start-degrees/accounting.html"},
+ {firm:"Deloitte",prog:"BrightStart Level 7 Apprenticeship: Audit and Assurance",area:"Finance",degree:"Professional qualification route to chartered accountancy",min:104,label:"104 UCAS points",when:"Register interest",url:"https://higherin.com/jobs/43764/deloitte/register-your-interest-brightstart-level-7-apprenticeship-2027-audit-and-assurance"},
+ {firm:"Goldman Sachs",prog:"Engineering Degree Apprenticeship 2027",area:"Tech",degree:"Digital and Technology Solutions, QMUL in London or Warwick in Birmingham",when:"Open now",url:"https://www.goldmansachs.com/careers/students/programs-and-internships/emea/degree-apprentices"},
+ {firm:"Morgan Stanley",prog:"Technology Professional Degree Apprenticeship 2027",area:"Tech",degree:"Digital and Technology Solutions, Queen Mary University of London",min:128,label:"ABB, including Computer Science or Maths",mathsOrCS:true,when:"See listing",url:"https://www.brightnetwork.co.uk/graduate-jobs/morgan-stanley/technology-professional-degree-apprenticeship-programme-london-2027-arhq"},
+ {firm:"Lloyds Banking Group",prog:"Digital and Technology Solutions Degree Apprenticeship 2027",area:"Tech",degree:"Level 6 degree apprenticeship with Manchester Metropolitan University",when:"Recently opened",url:"https://www.brightnetwork.co.uk/graduate-jobs/lloyds-banking-group/digital-technology-solutions-degree-apprenticeship-2027"},
+ {firm:"Deloitte",prog:"BrightStart Technology Degree Apprenticeship 2027",area:"Tech",degree:"Level 6 Digital and Technology Solutions integrated degree",min:104,label:"104 UCAS points",when:"Rolling until filled",url:"https://www.brightnetwork.co.uk/graduate-jobs/deloitte/technology-strategy-consulting-engineering-brightstart-higher-apprenticeship-2027"},
+ {firm:"PwC",prog:"Technology Degree Apprenticeship",area:"Tech",degree:"Digital and Technology Solutions degree with placements at PwC. Apply through UCAS",when:"Through UCAS",url:"https://pwc.co.uk/careers/early-careers/our-programmes/flying-start-degrees/technology.html"},
+ {firm:"KPMG",prog:"Technology Degree Apprenticeship",area:"Tech",degree:"Level 6 Digital and Technology Solutions with BPP",when:"Not yet open for 2027",url:"https://www.kpmgcareers.co.uk/apprentice/technology-engineering/technology-apprenticeship/"},
+ {firm:"Dyson Institute",prog:"Undergraduate Engineer 2027",area:"Engineering",degree:"MEng Engineering (International), with 12 months in Asia",pay:"£23,500",when:"Closed 13 Dec 2026",url:"https://www.dysoninstitute.ac.uk/undergraduate/applying"},
+ {firm:"Rolls Royce",prog:"Engineering Degree Apprenticeship, Bristol",area:"Engineering",degree:"BEng Aerospace Engineering, University of the West of England. Also in Derby and Solihull",pay:"£23,933",date:"2027-02-19",url:"https://www.findapprenticeship.service.gov.uk/apprenticeship/reference/2000068856"},
+ {firm:"Jaguar Land Rover",prog:"Applied Professional Engineering Degree Apprenticeship",area:"Engineering",degree:"BEng Applied Professional Engineering with the University of Warwick. West Midlands and Halewood",pay:"£26,092",when:"Opens February 2027",url:"https://careers.jlr.com/early-careers/apprentices"},
+ {firm:"BAE Systems",prog:"Engineering Degree Apprenticeships",area:"Engineering",degree:"Aerospace, nuclear, software, electrical and more, at sites across the UK",when:"Opens January 2027",url:"https://www.baesystems.com/en/careers/locations/uk/apprentices"}
+];
+const pts={"A*":56,"A":48,"B":40,"C":32,"D":24,"E":16};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const $=id=>document.getElementById(id);
+["g1","g2","g3"].forEach(id=>{$(id).insertAdjacentHTML("beforeend",Object.keys(pts).map(g=>`<option value="${g}">${g}</option>`).join(""))});
+let f="all";
+function today(){const d=new Date();return new Date(d.getFullYear(),d.getMonth(),d.getDate())}
+function days(s){const[y,m,d]=s.split("-").map(Number);return Math.round((new Date(y,m-1,d)-today())/864e5)}
+function grades(){const v=["g1","g2","g3"].map(id=>$(id).value),m=$("ma").checked;return{v,total:v.reduce((a,g)=>a+(pts[g]||0),0),maths:m?v[0]:"",cs:$("cs").checked}}
+function check(r,g){
+  if(!r.min) return null;
+  let ok=g.total>=r.min;
+  if(r.mathsA) ok=ok&&(g.maths==="A"||g.maths==="A*");
+  if(r.mathsOrCS) ok=ok&&(!!g.maths||g.cs);
+  return ok;
+}
+function show(){
+  const g=grades(),n=g.v.filter(Boolean).length;
+  const list=rows.filter(r=>f==="all"||r.area===f);
+  let met=0,known=0;
+  $("list").innerHTML=list.map(r=>{
+    const c=n===3?check(r,g):undefined;
+    if(c!==null&&c!==undefined){known++;if(c)met++}
+    let when=r.when||"";
+    if(r.date){const d=days(r.date);when=d<0?"Closed":d===0?"Closes today":`Closes in ${d} days`}
+    const gChip=r.min?`<span class="chip${c===true?" ok":c===false?" no":""}">${c===true?"You meet ":c===false?"Needs ":"Needs "}${esc(r.label)}</span>`:`<span class="chip">Grades: see listing</span>`;
+    return `<div class="card"><div class="firm">${esc(r.firm)}</div><div class="prog">${esc(r.prog)}</div><div class="deg">${esc(r.degree)}</div><div class="chips">${gChip}${r.pay?`<span class="chip">${esc(r.pay)} a year</span>`:""}<span class="chip when">${esc(when)}</span></div><a href="${esc(r.url)}">View programme</a></div>`;
+  }).join("");
+  $("sum").textContent=n<3?"Choose all three grades to see which programmes you qualify for.":`${g.total} UCAS points. You meet the listed minimum for ${met} of the ${known} programmes that publish one.`;
+}
+["g1","g2","g3","ma","cs"].forEach(id=>$(id).addEventListener("change",show));
+document.querySelectorAll(".filters button").forEach(b=>b.addEventListener("click",()=>{f=b.dataset.f;document.querySelectorAll(".filters button").forEach(x=>x.setAttribute("aria-pressed",x===b));show()}));
+show();
+}
+</script>
+</body>
+</html>
